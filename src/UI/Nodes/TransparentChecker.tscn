@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://3pmb60gpst7b"]
+
+[ext_resource type="Script" uid="uid://idvb5vdtc6vy" path="res://src/UI/Nodes/TransparentChecker.gd" id="2"]
+
+[node name="TransparentChecker" type="ColorRect"]
+script = ExtResource("2")
+metadata/_edit_use_anchors_ = true
